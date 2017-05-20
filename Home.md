@@ -5,11 +5,14 @@
 
 refer this link for step by step indtallation https://wiki.ubuntu.com/ARM/OmapDesktopInstall
 
-## Step 2: PandaBoard setting a static IP If you wish to set a static IP address for you Pandaboard you will need to do the following at the command line.
+## Step 2: PandaBoard setting a static IP 
+
+If you wish to set a static IP address for you Pandaboard you will need to do the following at the command line.
 
 Please note that trying to use the graphical interface network manager will not work as the automatic IP address discovery process will occur at boot each time unless editing the /etc/network/interfaces file. We will need several pieces of information before we set the IP.
 
-Run: ifconfig You will receive back an screen similar to this:
+Run: _ifconfig_ 
+You will receive back an screen similar to this:
 
 usb0 Link encap:Ethernet HWaddr 1a:55:12:1c:49:33
 inet addr:192.168.1.7 Bcast:192.168.1.255 Mask:255.255.255.0 inet6 addr: fe80::a004:daff:febc:9927/64 Scope:Link UP BROADCAST RUNNING MULTICAST MTU:1492 Metric:1 RX packets:910 errors:0 dropped:0 overruns:0 frame:0 TX packets:561 errors:0 dropped:0 overruns:0 carrier:0 collisions:0 txqueuelen:1000 RX bytes:78853 (78.8 KB) TX bytes:77202 (77.2 KB)
